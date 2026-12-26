@@ -1,4 +1,4 @@
-[![My Notes Hub](assets/banner.svg)](https://sweyynotes.github.io/senior-notes/)
+[![My Notes Hub](assets/my-notes-cat.svg)](https://sweyynotes.github.io/senior-notes/)
 
 ## My Notes
 
