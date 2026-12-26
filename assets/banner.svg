@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240">
+<defs><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#526456"/></pattern></defs>
+<rect width="1000" height="240" rx="22" fill="#173c35"/><rect width="1000" height="240" rx="22" fill="url(#p)"/>
+<g font-family="Arial,sans-serif" fill="#fff6df"><text x="52" y="57" font-size="15" letter-spacing="5" fill="#f8c778">THE STUDY ARCHIVE</text><text x="49" y="145" font-family="Georgia,serif" font-size="85">Senior Notes</text><text x="54" y="196" font-size="22">What I wish I had in my first year.</text></g>
+<g transform="translate(708 57) rotate(-8 100 65)" stroke="#102e29" stroke-width="4" stroke-linejoin="round"><rect x="-9" y="6" width="236" height="144" rx="9" fill="#eaa463"/><path fill="#fff5da" d="M0 0Q55 -12 109 10Q164 -12 218 0V134Q160 123 109 145Q57 123 0 134Z"/><path d="M109 10V145M21 28l65 5m-65 17 65 5m-65 17 50 4m62 -43 64 -5m-64 27 64 -5m-64 27 45 -4" stroke="#79968a" stroke-width="3"/><path d="M151 89h28v76l-14 -12 -14 12Z" fill="#f28b69"/></g><path fill="#ffcf73" d="M681 30l6 20 20 6 -20 6 -6 20 -6 -20 -20 -6 20 -6Z"/></svg>
