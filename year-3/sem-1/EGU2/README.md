@@ -1,4 +1,4 @@
-# EGU2 · Elective Course
+# EGU2 · Entrepreneurship
 
 [Year 3](../../) / [Semester 1](../) · 2 credit hours
 
