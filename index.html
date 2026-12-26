@@ -7,6 +7,7 @@ h2{font-size:clamp(38px,4.5vw,58px)}#library,#tips{padding:32px 0 60px;border-to
 @keyframes in{from{opacity:0;transform:translateY(24px)}}@keyframes draw{from{transform:scaleX(0)}}@keyframes float{50%{transform:translateY(-13px) rotate(3deg)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{46%,52%{transform:scaleY(1)}49%{transform:scaleY(.07)}}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding:38px 0 20px}.art{max-width:360px;margin:auto}.grid{grid-template-columns:1fr;gap:32px}.folder b{display:inline;margin:0 16px}.cards{grid-template-columns:1fr}.folder{padding:14px}.folder b{font-size:26px}.row{gap:9px}nav a:not(.brand){display:none}.brand{font-size:23px}button,.pill{padding:9px 14px}#library .row small{display:none}}
 @media(prefers-reduced-motion:reduce){*,:before,:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}.still *,.still *:after{animation-play-state:paused!important;transition:none!important}
+.course{display:grid;grid-template-columns:105px 1fr auto;gap:6px 12px;transition:background .2s}.course b{color:#6940b8}.course div{grid-column:2/-1;font-size:14px;color:#544a64}#panel{scroll-margin:16px}@media(max-width:600px){#panel{padding:14px}.course{grid-template-columns:1fr auto;padding:12px 4px}.course span:first-of-type{grid-row:2;grid-column:1/-1}.course div{grid-column:1/-1}.tabs{gap:6px}.tabs button{font-size:13px;padding:7px}}
 </style>
 <nav><a href="#" class="brand"><span>✳</span> Sweyy Notes</a><div class="row"><a href="#library">Notes</a><a href="#tips">Study tips</a><button id="motion">Ⅱ Pause motion</button></div></nav>
 <main><section class="hero"><div><small>SWEYY’S STUDY SPACE</small><h1>My Notes<br><em>Hub.</em></h1><p>My course notes, revision checklists and study tips, all in one place.</p><a class="pill primary" href="#library">Browse notes ↓</a> <a class="pill" href="#tips">Study tips ↗</a></div>
@@ -38,6 +39,281 @@ h2{font-size:clamp(38px,4.5vw,58px)}#library,#tips{padding:32px 0 60px;border-to
 const grid=document.querySelector('.grid'), panel=document.querySelector('#panel'), motion=document.querySelector('#motion');
 motion.onclick=()=>{let off=document.body.classList.toggle('still');motion.textContent=off?'▷ Play motion':'Ⅱ Pause motion'};
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)motion.hidden=true;
+const plan=[
+ {
+  "rows": [
+   {
+    "code": "BAIT1043",
+    "title": "Systems Analysis and Design",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMMS1653",
+    "title": "Discrete Structures",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BJEL1713",
+    "title": "English for Tertiary Studies",
+    "cr": 3,
+    "info": ""
+   }
+  ],
+  "total": 9
+ },
+ {
+  "rows": [
+   {
+    "code": "BACS1013",
+    "title": "Problem Solving and Programming",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BACS1053",
+    "title": "Database Management",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BACS1113",
+    "title": "Computer Organisation and Architecture",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BAIT1173",
+    "title": "IT Fundamentals",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "MPU-3103",
+    "title": "Penghayatan Etika dan Peradaban",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BJEL1723",
+    "title": "Academic English",
+    "cr": 3,
+    "info": ""
+   }
+  ],
+  "total": 18
+ },
+ {
+  "rows": [
+   {
+    "code": "ECOQ",
+    "title": "Co-Curricular",
+    "cr": 2,
+    "info": ""
+   },
+   {
+    "code": "BMCS2023",
+    "title": "Object-Oriented Programming",
+    "cr": 3,
+    "info": "Requires BACS1013 · Problem Solving and Programming"
+   },
+   {
+    "code": "BMCS2093",
+    "title": "Operating Systems",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIT2004",
+    "title": "Fundamentals of Computer Networks",
+    "cr": 4,
+    "info": ""
+   },
+   {
+    "code": "BMIT2203",
+    "title": "Human Computer Interaction",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIT1023",
+    "title": "Web Design and Development",
+    "cr": 3,
+    "info": ""
+   }
+  ],
+  "total": 18
+ },
+ {
+  "rows": [
+   {
+    "code": "BMIT2023",
+    "title": "Web and Mobile Systems",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIT2043",
+    "title": "Introduction to Internet Security",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "MPU-3133",
+    "title": "Falsafah dan Isu Semasa",
+    "cr": 3,
+    "info": ""
+   }
+  ],
+  "total": 9
+ },
+ {
+  "rows": [
+   {
+    "code": "BMCS2053",
+    "title": "Object-Oriented Analysis and Design",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIT2154",
+    "title": "Switching and Routing Technologies",
+    "cr": 4,
+    "info": ""
+   },
+   {
+    "code": "BMIT2083",
+    "title": "Information Assurance and Security",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIS2113",
+    "title": "Information Technology Infrastructure",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMCS2003",
+    "title": "Artificial Intelligence",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIT3113",
+    "title": "Systems Administration",
+    "cr": 3,
+    "info": ""
+   }
+  ],
+  "total": 19
+ },
+ {
+  "rows": [
+   {
+    "code": "BMCS3183",
+    "title": "Advanced Database Management",
+    "cr": 3,
+    "info": "Requires BACS1053 · Database Management"
+   },
+   {
+    "code": "BMIT3084",
+    "title": "Enterprise Networking",
+    "cr": 4,
+    "info": ""
+   },
+   {
+    "code": "BMIT2183",
+    "title": "Software Security",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIT3153",
+    "title": "Digital Forensics",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "MPU-3302",
+    "title": "Integrity and Anti-Corruption",
+    "cr": 2,
+    "info": ""
+   }
+  ],
+  "total": 15
+ },
+ {
+  "rows": [
+   {
+    "code": "BMCS3403",
+    "title": "Project I",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BJEL2013",
+    "title": "English for Career Preparation",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "EGU2",
+    "title": "Elective Course",
+    "cr": 2,
+    "info": "Choose one of MPU-3212 Bahasa Kebangsaan A or MPU-3232 Entrepreneurship. Students without an SPM Bahasa Malaysia credit must pass Bahasa Kebangsaan A before graduation."
+   }
+  ],
+  "total": 8
+ },
+ {
+  "rows": [
+   {
+    "code": "BMCS3413",
+    "title": "Project II",
+    "cr": 3,
+    "info": "Requires BMCS3403 · Project I"
+   },
+   {
+    "code": "BMIT3173",
+    "title": "Integrative Programming",
+    "cr": 3,
+    "info": "Requires BMCS2023 · Object-Oriented Programming"
+   },
+   {
+    "code": "BMIT3123",
+    "title": "Vulnerability Assessment and Penetration Testing",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMIT3273",
+    "title": "Cloud Computing",
+    "cr": 3,
+    "info": ""
+   },
+   {
+    "code": "BMSE3153",
+    "title": "Software Project Management",
+    "cr": 3,
+    "info": ""
+   }
+  ],
+  "total": 15
+ },
+ {
+  "rows": [
+   {
+    "code": "BMIT305C",
+    "title": "Industrial Training",
+    "cr": 12,
+    "info": "Status requirement as listed in the plan — Good & Probation"
+   }
+  ],
+  "total": 12
+ }
+];
 let request=0;
 ['#c7afff','#ffb39b','#ffdf80'].forEach((c,i)=>{
 const y=i+1,b=document.createElement('button');b.className='folder';b.style.cssText='--c:'+c+';--d:'+i*.1+'s';b.innerHTML='<i>↗</i><small>0'+y+'</small><b>Year '+y+'</b>3 semesters';b.setAttribute('aria-expanded','false');grid.append(b);
@@ -52,17 +328,23 @@ let t=document.createElement('button');t.textContent='Semester '+s;tabs.append(t
 t.onclick=async()=>{
 for(let item of tabs.children)item.setAttribute('aria-pressed',String(item===t));
 const id=++request,folder='year-'+y+'/sem-'+s,repo='Sweyynotes/senior-notes';
-list.textContent='Looking for notes…';
+const semester=plan[(y-1)*3+s-1],base='https://github.com/'+repo+'/tree/main/'+folder;
+list.innerHTML='<strong>Year '+y+' · Semester '+s+' · '+semester.total+' credit hours</strong><div style="margin:10px 0">Select a course to open its notes folder.</div>';
+for(const {code,title,cr,info} of semester.rows){
+const a=document.createElement('a');a.className='file course';a.href=base+'/'+code;
+a.innerHTML='<b>'+code+'</b><span>'+title+'</span><span>'+cr+' cr ↗</span>'+(info?'<div>'+info+'</div>':'');
+list.append(a)
+}
 const link=(title,url)=>{let a=document.createElement('a');a.className='file';a.href=url;a.textContent=title+' ↗';list.append(a)};
 try{
 const r=await fetch('https://api.github.com/repos/'+repo+'/contents/'+folder);
-if(!r.ok)throw Error();const files=(await r.json()).filter(f=>f.name!=='README.md');
-if(id!==request)return;list.textContent=files.length?'':'No notes here yet. Try the revision sprint below.';
+if(!r.ok)throw Error();const files=(await r.json()).filter(f=>f.name!=='README.md'&&!semester.rows.some(row=>row.code===f.name));
+if(id!==request)return;
 files.forEach(f=>link(f.name,f.html_url));
-}catch{if(id!==request)return;list.textContent='Live list unavailable. Browse the folder directly.'}
+}catch{if(id!==request)return;}
 link('Year '+y+' · Semester '+s+' on GitHub','https://github.com/'+repo+'/tree/main/'+folder)
 }}
-tabs.firstChild.click();panel.scrollIntoView({block:'nearest'})
+tabs.firstChild.click();panel.scrollIntoView({block:'start'})
 }
 });
 </script></html>

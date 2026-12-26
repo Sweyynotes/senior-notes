@@ -1,5 +1,9 @@
 # Year 3 · Semester 3
 
-Use the file list above to browse by course code. Start each filename with the code, then the week and topic.
+**12 credit hours** · [Other semesters](../) · [My Notes Hub](../../)
 
-[Note template](../../templates/note.md) · [Other semesters](../) · [Home](../../)
+| Course folder | Subject | Credits |
+|---|---|---:|
+| [BMIT305C](BMIT305C/) | Industrial Training | 12 |
+
+**BMIT305C** — Status requirement as listed in the plan — Good & Probation
