@@ -1,4 +1,4 @@
-# Tips for juniors
+# My study tips
 
 **Before a tutorial**  
 Bring one question with your attempt attached. “Why does the sign change in step three?” gives your tutor a place to start.

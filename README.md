@@ -1,18 +1,9 @@
-![Senior Notes — What I wish I had in my first year](assets/banner.svg)
+[![My Notes Hub](assets/banner.svg)](https://sweyynotes.github.io/senior-notes/)
 
-[Year 1](year-1/) · [Year 2](year-2/) · [Year 3](year-3/) · [Year 4](year-4/) · [Exam revision](revision/) · [Senior tips](advice/)
+## My Notes
 
-## Start here
+I keep my lecture notes, worked examples and exam prep here. Each year folder is organized by semester.
 
-Pick your year above, then look for your course code. If you're revising for a test, try the [closed-book checklist](revision/) first.
+<a href="year-1/"><img width="24%" alt="Year 1" src="assets/year1.svg"></a> <a href="year-2/"><img width="24%" alt="Year 2" src="assets/year2.svg"></a> <a href="year-3/"><img width="24%" alt="Year 3" src="assets/year3.svg"></a> <a href="year-4/"><img width="24%" alt="Year 4" src="assets/year4.svg"></a>
 
-> **A note from your senior**  
-> Try the question before you read the solution. The part where you get stuck tells you what to review next.
-
-## Add your notes
-
-1. Open your year and semester. Choose **Add file → Upload files** for PDFs, slides or photos.
-2. For typed notes, copy the [note template](templates/note.md) into a new Markdown file. Use a name like `COURSE101-03-recursion.md` so classmates can search by code or topic.
-3. Choose **Commit changes** to save. The folder lists new files automatically.
-
-Before sharing, remove student IDs, grades and private comments. Only include materials you have permission to share.
+[Open my notes hub](https://sweyynotes.github.io/senior-notes/) · [Revision checklist](revision/) · [Study tips](advice/) · [Note template](templates/note.md)

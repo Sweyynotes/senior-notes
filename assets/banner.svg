@@ -1,5 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240">
-<defs><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#526456"/></pattern></defs>
-<rect width="1000" height="240" rx="22" fill="#173c35"/><rect width="1000" height="240" rx="22" fill="url(#p)"/>
-<g font-family="Arial,sans-serif" fill="#fff6df"><text x="52" y="57" font-size="15" letter-spacing="5" fill="#f8c778">THE STUDY ARCHIVE</text><text x="49" y="145" font-family="Georgia,serif" font-size="85">Senior Notes</text><text x="54" y="196" font-size="22">What I wish I had in my first year.</text></g>
-<g transform="translate(708 57) rotate(-8 100 65)" stroke="#102e29" stroke-width="4" stroke-linejoin="round"><rect x="-9" y="6" width="236" height="144" rx="9" fill="#eaa463"/><path fill="#fff5da" d="M0 0Q55 -12 109 10Q164 -12 218 0V134Q160 123 109 145Q57 123 0 134Z"/><path d="M109 10V145M21 28l65 5m-65 17 65 5m-65 17 50 4m62 -43 64 -5m-64 27 64 -5m-64 27 45 -4" stroke="#79968a" stroke-width="3"/><path d="M151 89h28v76l-14 -12 -14 12Z" fill="#f28b69"/></g><path fill="#ffcf73" d="M681 30l6 20 20 6 -20 6 -6 20 -6 -20 -20 -6 20 -6Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410">
+<style>.float,.book,.star,.eyes{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:no-preference){.float{animation:bob 3s infinite ease-in-out}.star{animation:spin 12s linear infinite}.eyes{animation:blink 4s infinite}}@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{47%,53%{transform:scaleY(1)}50%{transform:scaleY(.08)}}</style>
+<rect width="1000" height="410" rx="24" fill="#fffbef"/>
+<g fill="#252139"><text x="48" y="65" font-family="monospace" font-weight="bold" font-size="17" letter-spacing="2">SWEYY’S STUDY SPACE</text>
+<g font-family="Georgia,serif" font-size="103" letter-spacing="-5"><text x="43" y="181">My Notes</text><text x="43" y="280" font-style="italic" fill="#7048cb">Hub.</text></g>
+<path d="M48 300Q133 289 238 300" stroke="#ff926e" stroke-width="5" fill="none"/>
+<text x="48" y="359" font-family="Georgia,serif" font-size="25">Course notes, revision &amp; study tips</text></g>
+<g transform="translate(519 14) scale(.92)"  stroke="#252139" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<defs><g id="book"><path fill="currentColor" d="M45 0H325Q292 36 325 74H45C-5 74 -5 0 45 0Z"/><path fill="#fffbed" d="M230 9H323Q306 37 323 65H230Q204 37 230 9Z"/><path d="M242 26h58m-66 16h55m-48 11h64M56 1v71M69 1v71" fill="none"/><path fill="#ff885f" d="M260 40h25v58l-13 -12 -12 12Z"/></g>
+<path id="spark" d="M0 -31Q4 -4 25 0Q4 4 0 31Q-4 4 -25 0Q-4 -4 0 -31Z"/></defs>
+<circle cx="254" cy="213" r="190" fill="#eae1ff" stroke="none"/><ellipse cx="254" cy="385" rx="180" ry="14" fill="#252139"/>
+<use href="#book" x="95" y="302" color="#aa93fb" transform="rotate(3 250 330)"/>
+<use href="#book" x="62" y="225" color="#8adaba" transform="rotate(-4 240 260)"/>
+<g class="book"><use href="#book" x="105" y="145" color="#ff997f" transform="rotate(7 250 180)"/></g>
+<g class="float">
+<path fill="#ffb476" d="M159 88L153 21Q153 9 165 15L219 45Q253 36 282 45L335 15Q348 8 346 25L340 90Q365 166 250 171Q137 165 159 88Z"/>
+<path fill="#ff917e" stroke="none" d="M168 37L174 74L199 55Z M330 37L325 74L301 55Z"/>
+<path stroke="#df7c45" stroke-width="8" d="M233 49l3 13m14-15v21m17-19-3 13"/>
+<g class="eyes" fill="#252139"><ellipse cx="211" cy="100" rx="5" ry="10"/><ellipse cx="288" cy="100" rx="5" ry="10"/></g>
+<path fill="#fff2dc" stroke="none" d="M192 135Q200 112 250 111T310 135Q290 158 250 158T192 135Z"/>
+<path d="M234 120q8 13 16 0 8 13 16 0M250 119v-5m-74-4-39-9m40 22-37 6m183-19 39-9m-40 22 37 6" fill="none"/>
+<path fill="#fa8584" d="M244 111h12l-6 6Z"/>
+<path fill="#ffda64" d="M249 139l11 21 24 3-17 17 4 23-22-11-21 11 4-23-17-17 24-3Z"/>
+<g fill="#fff2dc"><ellipse cx="189" cy="163" rx="25" ry="18"/><ellipse cx="311" cy="174" rx="25" ry="18"/></g></g>
+<g fill="#ffda64"><g class="star"><use href="#spark" x="78" y="142"/></g><use href="#spark" x="441" y="268" class="float"/></g><path d="M365 57l20 -30m-4 47 36 -10M61 316q-54 -5 -36 -42t35 -2q-5 19 -38 -7" fill="none"/>
+</g></svg>
